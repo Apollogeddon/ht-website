@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.5.4](https://github.com/Apollogeddon/ht-website/compare/v1.5.3...v1.5.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump minimatch from 11.0.9 to 11.0.10 ([#177](https://github.com/Apollogeddon/ht-website/issues/177)) ([971c73d](https://github.com/Apollogeddon/ht-website/commit/971c73d22481c67c2bac7f5a59c87ae6a9c800c6))
+* **deps:** bump qs from 6.16.0 to 6.16.2 ([#176](https://github.com/Apollogeddon/ht-website/issues/176)) ([39c1270](https://github.com/Apollogeddon/ht-website/commit/39c12701fff3710bc602b5ce1bfc40630070ee18))
+* **deps:** bump the dependencies group across 1 directory with 9 updates ([#175](https://github.com/Apollogeddon/ht-website/issues/175)) ([6789598](https://github.com/Apollogeddon/ht-website/commit/678959860e431692b998313efc3d5ae3f1634725))
+* **deps:** bump the dependencies group with 3 updates ([#163](https://github.com/Apollogeddon/ht-website/issues/163)) ([8215f7d](https://github.com/Apollogeddon/ht-website/commit/8215f7dcd63616fd555e085b8fe47232f31ea672))
+* **deps:** patch vulnerabilities via osv-scanner ([5fd2c68](https://github.com/Apollogeddon/ht-website/commit/5fd2c68df935a8110573b0545e87ff9e796ba634))
+
 ## [1.5.3](https://github.com/Apollogeddon/ht-website/compare/v1.5.2...v1.5.3) (2026-10-17)
 
 
