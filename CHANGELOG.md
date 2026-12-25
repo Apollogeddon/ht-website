@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.5.4](https://github.com/Apollogeddon/ht-website/compare/v1.5.3...v1.5.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.5.2 to 7.5.3 in the dependencies group ([#182](https://github.com/Apollogeddon/ht-website/issues/182)) ([8c78797](https://github.com/Apollogeddon/ht-website/commit/8c78797a2e55cc2abb0a5f2b162ea72e433770d0))
+* **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([#181](https://github.com/Apollogeddon/ht-website/issues/181)) ([bd454fa](https://github.com/Apollogeddon/ht-website/commit/bd454fa26210da6035b0df3c537e5b140d9fc4b1))
+* **deps:** bump minimatch from 11.0.9 to 11.0.10 ([#177](https://github.com/Apollogeddon/ht-website/issues/177)) ([971c73d](https://github.com/Apollogeddon/ht-website/commit/971c73d22481c67c2bac7f5a59c87ae6a9c800c6))
+* **deps:** bump qs from 6.16.0 to 6.16.2 ([#176](https://github.com/Apollogeddon/ht-website/issues/176)) ([39c1270](https://github.com/Apollogeddon/ht-website/commit/39c12701fff3710bc602b5ce1bfc40630070ee18))
+* **deps:** bump the dependencies group across 1 directory with 4 updates ([#179](https://github.com/Apollogeddon/ht-website/issues/179)) ([6330289](https://github.com/Apollogeddon/ht-website/commit/6330289128f24a12b7779233b52c3281f47f11ab))
+* **deps:** bump the dependencies group across 1 directory with 9 updates ([#175](https://github.com/Apollogeddon/ht-website/issues/175)) ([6789598](https://github.com/Apollogeddon/ht-website/commit/678959860e431692b998313efc3d5ae3f1634725))
+* **deps:** bump the dependencies group with 3 updates ([#163](https://github.com/Apollogeddon/ht-website/issues/163)) ([8215f7d](https://github.com/Apollogeddon/ht-website/commit/8215f7dcd63616fd555e085b8fe47232f31ea672))
+* **deps:** bump the dependencies group with 4 updates ([#180](https://github.com/Apollogeddon/ht-website/issues/180)) ([39f3992](https://github.com/Apollogeddon/ht-website/commit/39f3992476fcc373a385aad1abd98f85d7d0b4c4))
+* **deps:** patch vulnerabilities via osv-scanner ([5fd2c68](https://github.com/Apollogeddon/ht-website/commit/5fd2c68df935a8110573b0545e87ff9e796ba634))
+
 ## [1.5.3](https://github.com/Apollogeddon/ht-website/compare/v1.5.2...v1.5.3) (2026-10-17)
 
 
